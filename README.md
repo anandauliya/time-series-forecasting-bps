@@ -6,7 +6,7 @@ Tugas Individu Peramalan *Time Series*, mata kuliah Sains Manajemen, Departemen 
 |---|---|
 | Nama | Ananda Auliya Rahma |
 | NIM | 24/533691/PA/22608 |
-| Laporan | [`laporan/Laporan_NIM_Nama.pdf`](laporan/Laporan_NIM_Nama.pdf) |
+| Laporan | [`laporan/Laporan_NIM_Nama.pdf`](laporan/Laporan_24533691PA22608_AnandaAuliya.pdf) |
 | Notebook | [`notebook/forecasting.ipynb`](notebook/forecasting.ipynb) |
 
 Repositori ini membandingkan tiga kelompok metode untuk meramalkan jumlah kunjungan wisatawan mancanegara (wisman) bulanan ke Indonesia:
